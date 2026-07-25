@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Product Details | BagApp</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+
+<body class="bg-[#fafafa]">
+
+
+    <!-- Navbar -->
+
+    <%- include("./partials/navbar") %>
+
+
+
+        <!-- Product Section -->
+
+        <section class="max-w-7xl mx-auto px-6 pt-36 pb-24">
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-14">
+
+
+                <!-- Product Image -->
+
+                <div>
+
+                    <div class="bg-white rounded-3xl overflow-hidden">
+
+                        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62"
+                            class="w-full h-[600px] object-cover">
+
+                    </div>
+
+
+                    <!-- Small Images -->
+
+                    <div class="flex gap-5 mt-6">
+
+                        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62"
+                            class="w-24 h-24 rounded-xl object-cover border cursor-pointer">
+
+
+                        <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa"
+                            class="w-24 h-24 rounded-xl object-cover border cursor-pointer">
+
+
+                        <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3"
+                            class="w-24 h-24 rounded-xl object-cover border cursor-pointer">
+
+                    </div>
+
+                </div>
+
+
+
+
+                <!-- Product Details -->
+
+                <div class="flex flex-col justify-center">
+
+
+                    <p class="text-gray-500 mb-3">
+                        Premium Collection
+                    </p>
+
+
+                    <h1 class="text-4xl font-bold text-gray-900">
+                        Urban Leather Backpack
+                    </h1>
+
+
+
+                    <!-- Rating -->
+
+                    <div class="flex items-center gap-3 mt-5">
+
+                        <span>
+                            ⭐⭐⭐⭐⭐
+                        </span>
+
+                        <span class="text-gray-500">
+                            4.8 (120 Reviews)
+                        </span>
+
+                    </div>
+
+
+
+
+                    <!-- Price -->
+
+                    <h2 class="text-3xl font-bold mt-8">
+                        $120
+                    </h2>
+
+
+                    <p class="text-gray-600 mt-6 leading-relaxed">
+                        A premium everyday backpack designed with
+                        comfort and durability. Perfect for office,
+                        travel and daily use.
+                    </p>
+
+
+
+
+                    <!-- Color -->
+
+                    <div class="mt-8">
+
+                        <h3 class="font-semibold mb-4">
+                            Color
+                        </h3>
+
+
+                        <div class="flex gap-4">
+
+                            <button class="w-8 h-8 rounded-full bg-black border-4 border-white shadow">
+                            </button>
+
+
+                            <button class="w-8 h-8 rounded-full bg-[#8B4513]">
+                            </button>
+
+
+                            <button class="w-8 h-8 rounded-full bg-gray-400">
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+
+
+                    <!-- Quantity -->
+
+                    <div class="mt-8">
+
+                        <h3 class="font-semibold mb-4">
+                            Quantity
+                        </h3>
+
+
+                        <div class="flex items-center gap-5">
+
+                            <button class="w-10 h-10 rounded-full border">
+                                -
+                            </button>
+
+
+                            <span class="text-xl">
+                                1
+                            </span>
+
+
+                            <button class="w-10 h-10 rounded-full border">
+                                +
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+
+
+                    <!-- Buttons -->
+
+                    <div class="flex gap-5 mt-10">
+
+                        <button class="flex-1 bg-black text-white py-4 rounded-full hover:bg-gray-800 transition">
+                            Add To Cart
+                        </button>
+
+
+                        <button
+                            class="flex-1 border border-black py-4 rounded-full hover:bg-black hover:text-white transition">
+                            Buy Now
+                        </button>
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+
+
+        <!-- Product Description -->
+
+        <section class="max-w-7xl mx-auto px-6 pb-20">
+
+            <div class="bg-white rounded-3xl p-10">
+
+
+                <h2 class="text-3xl font-semibold mb-6">
+                    Product Description
+                </h2>
+
+
+                <p class="text-gray-600 leading-8">
+                    Crafted with premium materials, this backpack
+                    provides a stylish appearance with excellent
+                    storage capacity. It includes a dedicated laptop
+                    compartment and comfortable shoulder support.
+                </p>
+
+
+
+                <div class="grid md:grid-cols-3 gap-8 mt-10">
+
+
+                    <div>
+
+                        <h3 class="font-semibold text-lg">
+                            ✓ Premium Material
+                        </h3>
+
+                        <p class="text-gray-500 mt-2">
+                            High quality durable fabric
+                        </p>
+
+                    </div>
+
+
+
+                    <div>
+
+                        <h3 class="font-semibold text-lg">
+                            ✓ Laptop Compartment
+                        </h3>
+
+                        <p class="text-gray-500 mt-2">
+                            Fits laptops up to 15 inches
+                        </p>
+
+                    </div>
+
+
+
+                    <div>
+
+                        <h3 class="font-semibold text-lg">
+                            ✓ Comfortable Design
+                        </h3>
+
+                        <p class="text-gray-500 mt-2">
+                            Designed for daily comfort
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+
+
+
+        <!-- Related Products -->
+
+        <section class="max-w-7xl mx-auto px-6 pb-20">
+
+
+            <h2 class="text-3xl font-semibold mb-8">
+                Related Products
+            </h2>
+
+
+
+            <div class="grid md:grid-cols-3 gap-8">
+
+
+
+                <div class="bg-white rounded-3xl overflow-hidden">
+
+                    <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa"
+                        class="h-72 w-full object-cover">
+
+
+                    <div class="p-5">
+
+                        <h3 class="font-semibold">
+                            Travel Bag
+                        </h3>
+
+                        <p class="text-gray-500 mt-2">
+                            $150
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+
+
+                <div class="bg-white rounded-3xl overflow-hidden">
+
+                    <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3"
+                        class="h-72 w-full object-cover">
+
+
+                    <div class="p-5">
+
+                        <h3 class="font-semibold">
+                            Office Bag
+                        </h3>
+
+                        <p class="text-gray-500 mt-2">
+                            $180
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+
+
+                <div class="bg-white rounded-3xl overflow-hidden">
+
+                    <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62"
+                        class="h-72 w-full object-cover">
+
+
+                    <div class="p-5">
+
+                        <h3 class="font-semibold">
+                            Classic Backpack
+                        </h3>
+
+                        <p class="text-gray-500 mt-2">
+                            $130
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+</body>
+
+</html>

@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Profile | CarryCraft</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+
+<body class="bg-[#fafafa]">
+
+
+    <!-- Navbar -->
+
+    <%- include("./partials/navbar") %>
+
+
+
+
+        <!-- Header -->
+
+        <section class="bg-[#f5efe8] pt-36 pb-16">
+
+            <div class="max-w-7xl mx-auto px-6 text-center">
+
+                <h1 class="text-5xl font-bold">
+                    My Account
+                </h1>
+
+                <p class="text-gray-600 mt-4">
+                    Manage your profile and orders
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+
+
+
+        <!-- Profile Section -->
+
+        <section class="max-w-7xl mx-auto px-6 py-16">
+
+
+            <div class="grid grid-cols-1 lg:grid-cols-4 gap-10">
+
+
+
+                <!-- Sidebar -->
+
+
+                <aside class="bg-white rounded-3xl p-8 h-fit">
+
+
+                    <div class="text-center">
+
+
+                        <div
+                            class="w-24 h-24 mx-auto bg-[#f5efe8] rounded-full flex items-center justify-center text-4xl">
+
+                            👤
+
+                        </div>
+
+
+                        <h2 class="font-semibold text-xl mt-5">
+                            Sanjay
+                        </h2>
+
+
+                        <p class="text-gray-500 mt-2">
+                            sanjay@email.com
+                        </p>
+
+
+                    </div>
+
+
+
+
+                    <div class="mt-8 space-y-4">
+
+
+                        <button class="w-full text-left px-4 py-3 rounded-xl bg-black text-white">
+
+                            Profile
+
+                        </button>
+
+
+                        <button class="w-full text-left px-4 py-3 rounded-xl hover:bg-gray-100">
+
+                            My Orders
+
+                        </button>
+
+
+                        <button class="w-full text-left px-4 py-3 rounded-xl hover:bg-gray-100">
+
+                            Wishlist
+
+                        </button>
+
+
+                        <button class="w-full text-left px-4 py-3 rounded-xl hover:bg-gray-100">
+
+                            Addresses
+
+                        </button>
+
+
+                        <button class="w-full text-left px-4 py-3 rounded-xl text-red-500">
+
+                            Logout
+
+                        </button>
+
+
+                    </div>
+
+
+                </aside>
+
+
+
+
+
+
+
+
+                <!-- Content -->
+
+
+                <div class="lg:col-span-3 space-y-8">
+
+
+
+
+
+                    <!-- Personal Information -->
+
+
+                    <div class="bg-white rounded-3xl p-8">
+
+
+                        <h2 class="text-2xl font-semibold mb-8">
+
+                            Personal Information
+
+                        </h2>
+
+
+
+                        <div class="grid md:grid-cols-2 gap-6">
+
+
+                            <div>
+
+                                <p class="text-gray-500">
+                                    Full Name
+                                </p>
+
+                                <h3 class="font-medium mt-2">
+                                    Sanjay Mudaliar
+                                </h3>
+
+                            </div>
+
+
+
+                            <div>
+
+                                <p class="text-gray-500">
+                                    Email
+                                </p>
+
+                                <h3 class="font-medium mt-2">
+                                    sanjay@email.com
+                                </h3>
+
+                            </div>
+
+
+
+                            <div>
+
+                                <p class="text-gray-500">
+                                    Phone
+                                </p>
+
+                                <h3 class="font-medium mt-2">
+                                    +91 9876543210
+                                </h3>
+
+                            </div>
+
+
+
+                        </div>
+
+
+                    </div>
+
+
+
+
+
+
+
+                    <!-- Recent Orders -->
+
+
+                    <div class="bg-white rounded-3xl p-8">
+
+
+                        <h2 class="text-2xl font-semibold mb-8">
+
+                            Recent Orders
+
+                        </h2>
+
+
+
+
+                        <div class="flex items-center gap-5">
+
+
+                            <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62"
+                                class="w-20 h-20 rounded-xl object-cover">
+
+
+
+                            <div class="flex-1">
+
+
+                                <h3 class="font-semibold">
+
+                                    Urban Leather Backpack
+
+                                </h3>
+
+
+                                <p class="text-gray-500 mt-1">
+
+                                    Order ID: #CC10245
+
+                                </p>
+
+
+                            </div>
+
+
+
+                            <span class="text-green-600 font-medium">
+
+                                Delivered
+
+                            </span>
+
+
+                        </div>
+
+
+                    </div>
+
+
+
+
+
+
+
+
+                    <!-- Saved Address -->
+
+
+                    <div class="bg-white rounded-3xl p-8">
+
+
+                        <h2 class="text-2xl font-semibold mb-6">
+
+                            Saved Address
+
+                        </h2>
+
+
+
+                        <p class="text-gray-600 leading-7">
+
+                            Home Address<br>
+                            Ahmedabad, Gujarat<br>
+                            India
+
+                        </p>
+
+
+                    </div>
+
+
+
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+
+</body>
+
+</html>

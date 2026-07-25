@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard | CarryCraft</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+
+<body class="bg-[#fafafa]">
+
+
+    <div class="flex min-h-screen">
+
+
+        <!-- Sidebar -->
+
+
+        <aside class="w-72 bg-black text-white p-8">
+
+
+            <h1 class="text-3xl font-black mb-10">
+                Carry<span class="text-amber-500">Craft</span>
+            </h1>
+
+
+
+            <nav class="space-y-4">
+
+
+                <a href="/owners/dashboard" class="block bg-white text-black px-5 py-3 rounded-xl">
+                    Dashboard
+                </a>
+
+
+                <a href="/owners/product" class="block px-5 py-3 rounded-xl hover:bg-gray-800">
+                    Products
+                </a>
+
+
+                <a href="#" class="block px-5 py-3 rounded-xl hover:bg-gray-800">
+                    Orders
+                </a>
+
+
+                <a href="#" class="block px-5 py-3 rounded-xl hover:bg-gray-800">
+                    Users
+                </a>
+
+
+                <a href="#" class="block px-5 py-3 rounded-xl text-red-400">
+                    Logout
+                </a>
+
+
+            </nav>
+
+
+        </aside>
+
+
+
+
+
+
+
+        <!-- Main Content -->
+
+
+        <main class="flex-1 p-10">
+
+
+
+            <h1 class="text-4xl font-bold">
+                Dashboard
+            </h1>
+
+
+            <p class="text-gray-500 mt-2">
+                Welcome back, Admin
+            </p>
+
+
+
+
+
+
+            <!-- Statistics -->
+
+
+            <div class="grid md:grid-cols-3 gap-8 mt-10">
+
+
+
+                <div class="bg-white rounded-3xl p-8 shadow-sm">
+
+
+                    <p class="text-gray-500">
+                        Total Products
+                    </p>
+
+
+                    <h2 class="text-4xl font-bold mt-3">
+                        120
+                    </h2>
+
+
+                </div>
+
+
+
+
+
+                <div class="bg-white rounded-3xl p-8 shadow-sm">
+
+
+                    <p class="text-gray-500">
+                        Total Orders
+                    </p>
+
+
+                    <h2 class="text-4xl font-bold mt-3">
+                        540
+                    </h2>
+
+
+                </div>
+
+
+
+
+
+                <div class="bg-white rounded-3xl p-8 shadow-sm">
+
+
+                    <p class="text-gray-500">
+                        Revenue
+                    </p>
+
+
+                    <h2 class="text-4xl font-bold mt-3">
+                        $12,500
+                    </h2>
+
+
+                </div>
+
+
+
+            </div>
+
+
+
+
+
+
+
+            <!-- Recent Orders -->
+
+
+            <div class="bg-white rounded-3xl p-8 mt-10">
+
+
+                <h2 class="text-2xl font-semibold mb-8">
+                    Recent Orders
+                </h2>
+
+
+
+                <div class="overflow-x-auto">
+
+
+                    <table class="w-full text-left">
+
+
+                        <thead>
+
+                            <tr class="border-b">
+
+                                <th class="pb-4">
+                                    Order ID
+                                </th>
+
+
+                                <th>
+                                    Customer
+                                </th>
+
+
+                                <th>
+                                    Amount
+                                </th>
+
+
+                                <th>
+                                    Status
+                                </th>
+
+                            </tr>
+
+                        </thead>
+
+
+
+
+                        <tbody>
+
+
+                            <tr class="border-b">
+
+
+                                <td class="py-5">
+                                    #CC10245
+                                </td>
+
+
+                                <td>
+                                    Rahul
+                                </td>
+
+
+                                <td>
+                                    $130
+                                </td>
+
+
+                                <td class="text-green-600">
+                                    Delivered
+                                </td>
+
+
+                            </tr>
+
+
+
+
+
+                            <tr>
+
+
+                                <td class="py-5">
+                                    #CC10246
+                                </td>
+
+
+                                <td>
+                                    Amit
+                                </td>
+
+
+                                <td>
+                                    $180
+                                </td>
+
+
+                                <td class="text-yellow-600">
+                                    Processing
+                                </td>
+
+
+                            </tr>
+
+
+                        </tbody>
+
+
+                    </table>
+
+
+                </div>
+
+
+            </div>
+
+
+
+        </main>
+
+
+    </div>
+
+
+</body>
+
+</html>

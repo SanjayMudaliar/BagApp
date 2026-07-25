@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Products | CarryCraft Admin</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+
+<body class="bg-[#fafafa]">
+
+
+    <div class="flex min-h-screen">
+
+
+        <!-- Sidebar -->
+
+        <aside class="w-72 bg-black text-white p-8">
+
+
+            <h1 class="text-3xl font-black mb-10">
+                Carry<span class="text-amber-500">Craft</span>
+            </h1>
+
+
+
+            <nav class="space-y-4">
+
+
+                <a href="/owners/dashboard" class="block px-5 py-3 rounded-xl hover:bg-gray-800">
+                    Dashboard
+                </a>
+
+
+                <a href="/owners/product" class="block bg-white text-black px-5 py-3 rounded-xl">
+                    Products
+                </a>
+
+
+                <a href="#" class="block px-5 py-3 rounded-xl hover:bg-gray-800">
+                    Orders
+                </a>
+
+
+                <a href="#" class="block px-5 py-3 rounded-xl hover:bg-gray-800">
+                    Users
+                </a>
+
+
+                <a href="#" class="block px-5 py-3 rounded-xl text-red-400">
+                    Logout
+                </a>
+
+
+            </nav>
+
+
+        </aside>
+
+
+
+
+
+
+
+        <!-- Main Content -->
+
+
+        <main class="flex-1 p-10">
+
+
+            <div class="flex justify-between items-center">
+
+
+                <div>
+
+                    <h1 class="text-4xl font-bold">
+                        Products
+                    </h1>
+
+
+                    <p class="text-gray-500 mt-2">
+                        Manage your product inventory
+                    </p>
+
+                </div>
+
+
+
+
+                <button onclick="openProductModal()" class="bg-black text-white px-6 py-3 rounded-full">
+
+                    + Add Product
+
+                </button>
+
+
+            </div>
+
+
+
+
+
+
+
+            <!-- Search -->
+
+
+            <div class="mt-10">
+
+
+                <input type="text" placeholder="Search products..."
+                    class="w-full bg-white border rounded-xl px-5 py-4 outline-none">
+
+
+            </div>
+
+
+
+
+
+
+
+
+            <!-- Products Table -->
+
+
+            <div class="bg-white rounded-3xl p-8 mt-8">
+
+
+                <div class="overflow-x-auto">
+
+
+                    <table class="w-full text-left">
+
+
+                        <thead>
+
+
+                            <tr class="border-b">
+
+
+                                <th class="pb-5">
+                                    Product
+                                </th>
+
+
+                                <th>
+                                    Name
+                                </th>
+
+
+                                <th>
+                                    Category
+                                </th>
+
+
+                                <th>
+                                    Price
+                                </th>
+
+
+                                <th>
+                                    Action
+                                </th>
+
+
+                            </tr>
+
+
+                        </thead>
+
+
+
+
+
+                        <tbody>
+
+
+                            <tr class="border-b">
+
+
+                                <td class="py-5">
+
+
+                                    <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62"
+                                        class="w-16 h-16 rounded-xl object-cover">
+
+
+                                </td>
+
+
+
+                                <td>
+
+                                    Urban Backpack
+
+                                </td>
+
+
+
+                                <td>
+
+                                    Backpack
+
+                                </td>
+
+
+
+                                <td>
+
+                                    $120
+
+                                </td>
+
+
+
+
+                                <td>
+
+
+                                    <div class="flex gap-3">
+
+
+                                        <button class="px-4 py-2 rounded-full bg-gray-100">
+
+                                            Edit
+
+                                        </button>
+
+
+
+                                        <button class="px-4 py-2 rounded-full bg-red-100 text-red-600">
+
+                                            Delete
+
+                                        </button>
+
+
+                                    </div>
+
+
+                                </td>
+
+
+                            </tr>
+
+
+
+
+
+
+
+                            <tr>
+
+
+                                <td class="py-5">
+
+
+                                    <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa"
+                                        class="w-16 h-16 rounded-xl object-cover">
+
+
+                                </td>
+
+
+
+                                <td>
+
+                                    Travel Bag
+
+                                </td>
+
+
+
+                                <td>
+
+                                    Travel
+
+                                </td>
+
+
+
+                                <td>
+
+                                    $150
+
+                                </td>
+
+
+
+
+                                <td>
+
+
+                                    <div class="flex gap-3">
+
+
+                                        <button class="px-4 py-2 rounded-full bg-gray-100">
+
+                                            Edit
+
+                                        </button>
+
+
+
+                                        <button class="px-4 py-2 rounded-full bg-red-100 text-red-600">
+
+                                            Delete
+
+                                        </button>
+
+
+                                    </div>
+
+
+                                </td>
+
+
+                            </tr>
+
+
+
+                        </tbody>
+
+
+                    </table>
+
+
+                </div>
+
+
+            </div>
+
+
+
+        </main>
+
+
+    </div>
+
+    <!-- Add Product Modal -->
+
+    <div id="productModal" class="fixed inset-0 bg-black/50 hidden items-center justify-center z-50">
+
+
+        <div class="bg-white w-full max-w-xl rounded-3xl p-8">
+
+
+            <div class="flex justify-between items-center mb-8">
+
+
+                <h2 class="text-2xl font-semibold">
+                    Add New Product
+                </h2>
+
+
+                <button onclick="closeProductModal()" class="text-2xl">
+
+                    ×
+
+                </button>
+
+
+            </div>
+
+
+
+
+
+            <div class="grid md:grid-cols-2 gap-5">
+
+
+                <input type="text" placeholder="Product Name" class="border rounded-xl px-5 py-3">
+
+
+                <input type="text" placeholder="Category" class="border rounded-xl px-5 py-3">
+
+
+                <input type="number" placeholder="Price" class="border rounded-xl px-5 py-3">
+
+
+                <input type="number" placeholder="Stock Quantity" class="border rounded-xl px-5 py-3">
+
+
+            </div>
+
+
+
+
+            <textarea placeholder="Product Description" class="border rounded-xl px-5 py-3 w-full mt-5 h-32"></textarea>
+
+
+
+
+
+            <div class="mt-5">
+
+                <label class="block mb-2 font-medium">
+                    Product Image
+                </label>
+
+
+                <input type="file" class="border rounded-xl px-5 py-3 w-full">
+
+
+            </div>
+
+
+
+
+
+
+            <button class="w-full bg-black text-white py-4 rounded-full mt-8">
+
+                Create Product
+
+            </button>
+
+
+        </div>
+
+
+    </div>
+
+
+
+
+    <script>
+
+        function openProductModal() {
+
+            const modal = document.getElementById("productModal");
+
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+
+        }
+
+
+        function closeProductModal() {
+
+            const modal = document.getElementById("productModal");
+
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+
+        }
+
+    </script>
+
+
+</body>
+
+</html>

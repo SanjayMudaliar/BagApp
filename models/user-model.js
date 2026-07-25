@@ -1,7 +1,5 @@
 const mongoose = require("mongoose");
 
-mongoose.connect("mogodb://127.0.0.1:27017/BagApp");
-
 const userSchema = mongoose.Schema({
   fullname: {
     type: String,
@@ -14,7 +12,6 @@ const userSchema = mongoose.Schema({
     type: Array,
     default: [],
   },
-  isadmin: Boolean,
   orders: {
     type: Array,
     default: [],

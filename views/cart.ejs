@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cart | BagApp</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+
+<body class="bg-[#fafafa]">
+
+
+    <!-- Navbar -->
+
+    <%- include("./partials/navbar") %>
+
+
+        <!-- Header -->
+
+        <section class="bg-[#f5efe8] pt-36 pb-24">
+
+            <div class="max-w-7xl mx-auto px-6 text-center">
+
+                <h1 class="text-5xl font-bold">
+                    Shopping Cart
+                </h1>
+
+                <p class="text-gray-600 mt-4">
+                    Review your selected products
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+
+
+
+        <!-- Cart Section -->
+
+        <section class="max-w-7xl mx-auto px-6 py-16">
+
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
+
+
+
+
+
+                <!-- Cart Items -->
+
+
+                <div class="lg:col-span-2 space-y-6">
+
+
+
+                    <!-- Cart Item -->
+
+
+                    <div class="bg-white rounded-3xl p-6 flex gap-6 items-center">
+
+
+                        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62"
+                            class="w-32 h-32 rounded-2xl object-cover">
+
+
+                        <div class="flex-1">
+
+
+                            <h2 class="text-xl font-semibold">
+                                Urban Leather Backpack
+                            </h2>
+
+
+                            <p class="text-gray-500 mt-2">
+                                Premium Collection
+                            </p>
+
+
+
+                            <h3 class="font-bold text-xl mt-4">
+                                $120
+                            </h3>
+
+
+                        </div>
+
+
+
+
+                        <!-- Quantity -->
+
+
+                        <div class="flex items-center gap-4">
+
+
+                            <button class="w-9 h-9 rounded-full border">
+                                -
+                            </button>
+
+
+                            <span>
+                                1
+                            </span>
+
+
+                            <button class="w-9 h-9 rounded-full border">
+                                +
+                            </button>
+
+
+                        </div>
+
+
+
+
+                        <button class="text-red-500">
+                            Remove
+                        </button>
+
+
+
+                    </div>
+
+
+
+
+
+
+                    <!-- Second Item -->
+
+
+                    <div class="bg-white rounded-3xl p-6 flex gap-6 items-center">
+
+
+                        <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa"
+                            class="w-32 h-32 rounded-2xl object-cover">
+
+
+                        <div class="flex-1">
+
+
+                            <h2 class="text-xl font-semibold">
+                                Travel Bag
+                            </h2>
+
+
+                            <p class="text-gray-500 mt-2">
+                                Adventure Series
+                            </p>
+
+
+
+                            <h3 class="font-bold text-xl mt-4">
+                                $150
+                            </h3>
+
+
+                        </div>
+
+
+
+                        <div class="flex items-center gap-4">
+
+
+                            <button class="w-9 h-9 rounded-full border">
+                                -
+                            </button>
+
+
+                            <span>
+                                1
+                            </span>
+
+
+                            <button class="w-9 h-9 rounded-full border">
+                                +
+                            </button>
+
+
+                        </div>
+
+
+
+                        <button class="text-red-500">
+                            Remove
+                        </button>
+
+
+                    </div>
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+
+
+                <!-- Order Summary -->
+
+
+                <div>
+
+
+                    <div class="bg-white rounded-3xl p-8">
+
+
+                        <h2 class="text-2xl font-semibold mb-8">
+                            Order Summary
+                        </h2>
+
+
+
+                        <div class="space-y-5">
+
+
+                            <div class="flex justify-between text-gray-600">
+
+                                <span>
+                                    Subtotal
+                                </span>
+
+                                <span>
+                                    $270
+                                </span>
+
+                            </div>
+
+
+
+
+                            <div class="flex justify-between text-gray-600">
+
+                                <span>
+                                    Shipping
+                                </span>
+
+                                <span>
+                                    $10
+                                </span>
+
+                            </div>
+
+
+
+                            <hr>
+
+
+
+                            <div class="flex justify-between text-xl font-bold">
+
+
+                                <span>
+                                    Total
+                                </span>
+
+
+                                <span>
+                                    $280
+                                </span>
+
+
+                            </div>
+
+
+                        </div>
+
+
+
+
+
+                        <button class="w-full bg-black text-white py-4 rounded-full mt-8 hover:bg-gray-800">
+
+                            Proceed To Checkout
+
+                        </button>
+
+
+
+                        <button class="w-full border border-black py-4 rounded-full mt-4">
+
+                            Continue Shopping
+
+                        </button>
+
+
+
+                    </div>
+
+
+                </div>
+
+
+
+            </div>
+
+
+        </section>
+
+
+
+</body>
+
+</html>
